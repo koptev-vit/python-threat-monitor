@@ -63,18 +63,38 @@ def vulners_scores(payload, ids):
         bulletin = documents.get(cve) or documents.get("CVELIST:" + cve)
         if not isinstance(bulletin, dict):
             continue
-        for path in (("cvss3", "cvssV3", "baseScore"), ("cvss", "score")):
-            value = bulletin
-            for key in path:
-                value = value.get(key) if isinstance(value, dict) else None
-            if (
-                type(value) in (float, int)
-                and math.isfinite(value)
-                and 0 <= value <= 10
-            ):
-                scores[cve] = value
-                break
+        score = bulletin_score(bulletin)
+        if score is not None:
+            scores[cve] = score
     return scores
+
+
+def bulletin_score(bulletin):
+    """Ищет CVSS v3 в сводке и метриках поставщиков бюллетеня."""
+    metrics = bulletin.get("metrics")
+    paths = [
+        ("cvss3", key, "baseScore") for key in ("cvssV31", "cvssV3", "cvssV30")
+    ]
+    if isinstance(metrics, dict):
+        paths.extend(
+            ("metrics", source, version, "baseScore")
+            for version in ("cvss31", "cvss30", "cvss3")
+            for source in metrics
+        )
+    summary = bulletin.get("cvss")
+    if isinstance(summary, dict) and summary.get("version") != "NONE":
+        paths.append(("cvss", "score"))
+    for path in paths:
+        value = bulletin
+        for key in path:
+            value = value.get(key) if isinstance(value, dict) else None
+        if (
+            type(value) in (float, int)
+            and math.isfinite(value)
+            and 0 <= value <= 10
+        ):
+            return value
+    return None
 
 
 def send_telegram(token, chat_id, message, timeout):

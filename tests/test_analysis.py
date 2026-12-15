@@ -72,8 +72,60 @@ class AnalysisTests(unittest.TestCase):
         accepted = analyze(dns, alerts, cves, {}, {cve: 8.2}, 6, 7)
         rejected = analyze(dns, alerts, cves, {}, {cve: 8.2}, 6, 9)
         self.assertEqual(accepted[0]["indicator"], cve)
-        self.assertEqual(accepted[0]["risk_score"], 78.2)
+        self.assertEqual(accepted[0]["risk_score"], 69.4)
         self.assertTrue(all(row["type"] == "ip" for row in rejected))
+
+    def test_checksum_exclusion_and_cve_links(self):
+        """Отделяет ошибки TCP и проверяет связь IP, сигнатуры и CVE."""
+        ip = "192.0.2.1"
+        dst = "192.0.2.2"
+        event = {
+            "event_type": "alert",
+            "src_ip": ip,
+            "dest_ip": dst,
+            "alert": {
+                "signature": "Rule",
+                "severity": 1,
+                "metadata": {"cve": ["CVE_2021_44228"]},
+            },
+        }
+        checksum = dict(
+            event, alert={"signature": "SURICATA TCPv4 invalid checksum"}
+        )
+        evidence = {}
+        dns, alerts, cves = summarize_events(
+            [checksum] * 10 + [event] * 9, 60, evidence
+        )
+        self.assertEqual(sum(evidence["checksum_alerts"].values()), 10)
+        self.assertEqual(alerts, {ip: 9})
+        cve = "CVE-2021-44228"
+        self.assertEqual(cves, {cve: 9})
+        rows = analyze(dns, alerts, cves, {}, {cve: 10}, 6, 7, evidence)
+        self.assertEqual(rows[0]["risk_score"], 100)
+        self.assertEqual(rows[1]["risk_score"], 66.6)
+        for row in rows:
+            detail = row["evidence"][0]
+            self.assertEqual((detail["src_ip"], detail["dest_ip"]), (ip, dst))
+            self.assertEqual(detail["cves"], {cve: 10})
+            self.assertEqual(detail["count"], 9)
+            self.assertEqual(row["risk_factors"]["severity"], 20)
+
+    def test_frequency_and_priority(self):
+        """Проверяет рост риска с частотой и приоритетом алертов."""
+        ip = "192.0.2.1"
+        scores = []
+        for count, severity in [(7, 3), (115, 3), (115, 1)]:
+            event = {
+                "event_type": "alert",
+                "src_ip": ip,
+                "alert": {"signature": "Test", "severity": severity},
+            }
+            evidence = {}
+            dns, alerts, cves = summarize_events([event] * count, 60, evidence)
+            rows = analyze(dns, alerts, cves, {}, {}, 6, 7, evidence)
+            scores.append(rows[0]["risk_score"])
+        self.assertLess(scores[0], scores[1])
+        self.assertLess(scores[1], scores[2])
 
     def test_risk_boundaries(self):
         """Проверяет уровни риска на границах диапазонов."""
@@ -131,3 +183,15 @@ class ApiTests(unittest.TestCase):
             "data": {"documents": {"CVELIST:" + cve: bulletin}},
         }
         self.assertEqual(vulners_scores(payload, [cve]), {cve: 8.2})
+
+    def test_vulners_provider_metrics(self):
+        """Извлекает CVSS 3.1 из метрик при пустой сводке Vulners."""
+        cve = "CVE-2021-44228"
+        bulletin = {"cvss": {"version": "NONE", "score": 0.0}, "cvss3": {}}
+        data = {
+            "result": "OK",
+            "data": {"documents": {"CVELIST:" + cve: bulletin}},
+        }
+        self.assertEqual(vulners_scores(data, [cve]), {})
+        bulletin["metrics"] = {"adp": {"cvss31": {"baseScore": 10.0}}}
+        self.assertEqual(vulners_scores(data, [cve]), {cve: 10.0})

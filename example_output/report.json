@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:46:30+00:00",
+  "generated_at": "2026-12-15T08:54:38+00:00",
   "mode": "demo",
   "sources": {
     "virustotal": {
@@ -13,7 +13,9 @@
     "suricata": {
       "status": "ok",
       "events": 41,
-      "invalid_lines": 0
+      "invalid_lines": 0,
+      "checksum_alerts": {},
+      "excluded_checksums": 0
     }
   },
   "thresholds": {
@@ -26,78 +28,196 @@
     {
       "type": "ip",
       "indicator": "192.0.2.10",
-      "dns_peak": 14,
       "alerts": 3,
+      "dns_peak": 14,
       "vt_malicious": 5,
       "vt_suspicious": 2,
       "cvss": null,
+      "severity": 2,
+      "evidence": [
+        {
+          "src_ip": "192.0.2.10",
+          "dest_ip": "192.0.2.99",
+          "signature": "Synthetic alert",
+          "severity": 2,
+          "cves": {},
+          "count": 3,
+          "virustotal": {
+            "malicious": 5,
+            "suspicious": 2
+          }
+        }
+      ],
       "risk_score": 100,
       "risk_level": "критический",
+      "risk_factors": {
+        "dns": 45,
+        "virustotal": 55,
+        "cvss": 0,
+        "alerts": 10.0,
+        "severity": 10
+      },
+      "reason": "Пик DNS +45, VirusTotal +55, Число алертов +10, Приоритет Suricata +10 (максимум 100)",
       "block_simulated": true,
       "notification": "simulated"
     },
     {
       "type": "cve",
       "indicator": "CVE-2023-6549",
-      "dns_peak": null,
       "alerts": 3,
+      "dns_peak": null,
       "vt_malicious": null,
       "vt_suspicious": null,
       "cvss": 8.2,
-      "risk_score": 86.5,
+      "severity": 2,
+      "evidence": [
+        {
+          "src_ip": "192.0.2.66",
+          "dest_ip": "192.0.2.99",
+          "signature": "Synthetic alert",
+          "severity": 2,
+          "cves": {
+            "CVE-2023-6549": 8.2
+          },
+          "count": 3,
+          "virustotal": null
+        }
+      ],
+      "risk_score": 81.5,
       "risk_level": "критический",
+      "risk_factors": {
+        "cvss": 61.5,
+        "alerts": 10.0,
+        "severity": 10
+      },
+      "reason": "CVSS +61.5, Число алертов +10, Приоритет Suricata +10",
       "block_simulated": false,
       "notification": "simulated"
     },
     {
       "type": "ip",
       "indicator": "198.51.100.20",
-      "dns_peak": 10,
       "alerts": 1,
+      "dns_peak": 10,
       "vt_malicious": 1,
       "vt_suspicious": 0,
       "cvss": null,
+      "severity": 2,
+      "evidence": [
+        {
+          "src_ip": "198.51.100.20",
+          "dest_ip": "192.0.2.99",
+          "signature": "Synthetic alert",
+          "severity": 2,
+          "cves": {},
+          "count": 1,
+          "virustotal": {
+            "malicious": 1,
+            "suspicious": 0
+          }
+        }
+      ],
       "risk_score": 62.5,
       "risk_level": "высокий",
+      "risk_factors": {
+        "dns": 37.5,
+        "virustotal": 10,
+        "cvss": 0,
+        "alerts": 5.0,
+        "severity": 10
+      },
+      "reason": "Пик DNS +37.5, VirusTotal +10, Число алертов +5, Приоритет Suricata +10",
       "block_simulated": false,
       "notification": "simulated"
     },
     {
       "type": "ip",
       "indicator": "192.0.2.66",
-      "dns_peak": 0,
       "alerts": 3,
+      "dns_peak": 0,
       "vt_malicious": null,
       "vt_suspicious": null,
-      "cvss": null,
-      "risk_score": 45.0,
+      "cvss": 8.2,
+      "severity": 2,
+      "evidence": [
+        {
+          "src_ip": "192.0.2.66",
+          "dest_ip": "192.0.2.99",
+          "signature": "Synthetic alert",
+          "severity": 2,
+          "cves": {
+            "CVE-2023-6549": 8.2
+          },
+          "count": 3,
+          "virustotal": null
+        }
+      ],
+      "risk_score": 44.6,
       "risk_level": "средний",
+      "risk_factors": {
+        "dns": 0.0,
+        "virustotal": 0,
+        "cvss": 24.6,
+        "alerts": 10.0,
+        "severity": 10
+      },
+      "reason": "CVSS +24.6, Число алертов +10, Приоритет Suricata +10",
       "block_simulated": false,
       "notification": "not_required"
     },
     {
       "type": "ip",
       "indicator": "203.0.113.30",
-      "dns_peak": 6,
       "alerts": 0,
+      "dns_peak": 6,
       "vt_malicious": 0,
       "vt_suspicious": 2,
       "cvss": null,
+      "severity": null,
+      "evidence": [],
       "risk_score": 32.5,
       "risk_level": "средний",
+      "risk_factors": {
+        "dns": 22.5,
+        "virustotal": 10,
+        "cvss": 0,
+        "alerts": 0.0,
+        "severity": 0
+      },
+      "reason": "Пик DNS +22.5, VirusTotal +10",
       "block_simulated": false,
       "notification": "not_required"
     },
     {
       "type": "ip",
       "indicator": "203.0.113.31",
-      "dns_peak": 0,
       "alerts": 1,
+      "dns_peak": 0,
       "vt_malicious": null,
       "vt_suspicious": null,
       "cvss": null,
+      "severity": 2,
+      "evidence": [
+        {
+          "src_ip": "203.0.113.31",
+          "dest_ip": "192.0.2.99",
+          "signature": "Synthetic alert",
+          "severity": 2,
+          "cves": {},
+          "count": 1,
+          "virustotal": null
+        }
+      ],
       "risk_score": 15.0,
       "risk_level": "низкий",
+      "risk_factors": {
+        "dns": 0.0,
+        "virustotal": 0,
+        "cvss": 0,
+        "alerts": 5.0,
+        "severity": 10
+      },
+      "reason": "Число алертов +5, Приоритет Suricata +10",
       "block_simulated": false,
       "notification": "not_required"
     }

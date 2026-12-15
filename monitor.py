@@ -46,6 +46,11 @@ def load_settings():
     parser.add_argument(
         "--demo", action="store_true", help="Офлайн-пример без отправки данных"
     )
+    parser.add_argument(
+        "--no-notify",
+        action="store_true",
+        help="Выполнить анализ без отправки в Telegram",
+    )
     parser.add_argument("--config", type=Path, help="Путь к файлу настроек")
     parser.add_argument(
         "--logs", type=Path, help="Путь к журналу Suricata EVE"
@@ -114,6 +119,7 @@ def load_settings():
         parser.error(
             "Укажите --logs, настройте config.json или запустите --demo"
         )
+    settings["no_notify"] = args.no_notify
     return args.demo, settings
 
 
@@ -198,7 +204,7 @@ def collect_reputation(dns, alerts, cves, settings, demo):
             "Vulners",
             settings["timeout"],
             headers={"X-Api-Key": vulners_key},
-            json={"id": ids, "fields": ["cvss", "cvss3"]},
+            json={"id": ids, "fields": ["cvss", "cvss3", "metrics"]},
         )
         if payload is not None:
             scores = vulners_scores(payload, ids)
@@ -226,6 +232,7 @@ def react(findings, settings, demo):
         message = "{}: {} ({} из 100)".format(
             level.capitalize(), finding["indicator"], finding["risk_score"]
         )
+        message += " — " + finding["reason"]
         finding["block_simulated"] = (
             level == LEVELS[3] and finding["type"] == "ip"
         )
@@ -237,6 +244,8 @@ def react(findings, settings, demo):
             if demo:
                 LOG.info("Имитация уведомления Telegram: %s", message)
                 finding["notification"] = "simulated"
+            elif settings.get("no_notify"):
+                finding["notification"] = "disabled"
             elif (
                 settings["telegram_bot_token"] and settings["telegram_chat_id"]
             ):
@@ -333,7 +342,18 @@ def main():
     LOG.setLevel(logging.DEBUG)
     logging.getLogger("analysis").setLevel(logging.INFO)
     events, log_status = read_suricata(Path(settings["logs"]))
-    dns, alerts, cves = summarize_events(events, settings["dns_window"])
+    evidence = {}
+    dns, alerts, cves = summarize_events(
+        events, settings["dns_window"], evidence
+    )
+    log_status["checksum_alerts"] = evidence["checksum_alerts"]
+    log_status["excluded_checksums"] = sum(
+        evidence["checksum_alerts"].values()
+    )
+    LOG.info(
+        "Исключено алертов контрольной суммы: %d",
+        log_status["excluded_checksums"],
+    )
     reputation, cvss_scores, sources = collect_reputation(
         dns, alerts, cves, settings, demo
     )
@@ -346,6 +366,7 @@ def main():
         cvss_scores,
         settings["dns_threshold"],
         settings["cvss_threshold"],
+        evidence,
     )
     react(findings, settings, demo)
     report = {
@@ -377,14 +398,21 @@ def main():
                 "vt_malicious",
                 "vt_suspicious",
                 "cvss",
+                "severity",
+                "reason",
+                "risk_factors",
+                "evidence",
                 "risk_score",
                 "risk_level",
                 "block_simulated",
                 "notification",
             ]
-            pd.DataFrame(findings, columns=columns, dtype=object).to_csv(
-                destination, index=False, encoding="utf-8-sig"
-            )
+            table = pd.DataFrame(findings, columns=columns, dtype=object)
+            for column in ("risk_factors", "evidence"):
+                table[column] = table[column].map(
+                    lambda value: json.dumps(value, ensure_ascii=False)
+                )
+            table.to_csv(destination, index=False, encoding="utf-8-sig")
             metadata = {
                 key: value
                 for key, value in report.items()
