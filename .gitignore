@@ -5,3 +5,6 @@ __pycache__/
 output/
 *.log
 .DS_Store
+.idea/
+.ruff_cache/
+.pytest_cache/

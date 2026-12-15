@@ -5,22 +5,41 @@ import ipaddress
 import json
 import logging
 import math
+import os
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
 import pandas as pd
+from dotenv import dotenv_values
 from matplotlib import pyplot as plt
 from matplotlib.ticker import MaxNLocator
 
 from analysis import LEVELS, analyze, read_suricata, summarize_events
-from credentials import SECRET_KEYS, load_credentials
 from integrations import request_json, send_telegram, vt_stats, vulners_scores
 
 plt.switch_backend("Agg")
 
 ROOT = Path(__file__).resolve().parent
 LOG = logging.getLogger(__name__)
+SECRET_KEYS = (
+    "virustotal_api_key",
+    "vulners_api_key",
+    "telegram_bot_token",
+    "telegram_chat_id",
+)
+
+
+def load_credentials(legacy=None):
+    """Читает параметры доступа из окружения, .env или старого JSON."""
+    legacy = legacy or {}
+    values = dotenv_values(ROOT / ".env", interpolate=False)
+    credentials = {}
+    for key in SECRET_KEYS:
+        name = key.upper()
+        fallback = values.get(name, legacy.get(key, ""))
+        credentials[key] = os.getenv(name, fallback) or ""
+    return credentials
 
 
 def load_settings():
