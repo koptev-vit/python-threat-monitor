@@ -1,0 +1,48 @@
+{
+  "virustotal": {
+    "192.0.2.10": {
+      "data": {
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 5,
+            "suspicious": 2
+          }
+        }
+      }
+    },
+    "198.51.100.20": {
+      "data": {
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 1,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    "203.0.113.30": {
+      "data": {
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 2
+          }
+        }
+      }
+    }
+  },
+  "vulners": {
+    "result": "OK",
+    "data": {
+      "documents": {
+        "CVE-2023-6549": {
+          "cvss3": {
+            "cvssV3": {
+              "baseScore": 8.2
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "logs": "data/eve.jsonl",
+  "output": "output",
+  "format": "json",
+  "dns_threshold": 6,
+  "dns_window": 60,
+  "cvss_threshold": 7.0,
+  "timeout": 5,
+  "vt_max_requests": 4,
+  "virustotal_api_key": "",
+  "vulners_api_key": "",
+  "telegram_bot_token": "",
+  "telegram_chat_id": ""
+}
