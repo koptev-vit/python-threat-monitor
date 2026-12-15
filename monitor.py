@@ -30,15 +30,13 @@ SECRET_KEYS = (
 )
 
 
-def load_credentials(legacy=None):
-    """Читает параметры доступа из окружения, .env или старого JSON."""
-    legacy = legacy or {}
+def load_credentials():
+    """Загружает параметры доступа из окружения и файла .env."""
     values = dotenv_values(ROOT / ".env", interpolate=False)
     credentials = {}
     for key in SECRET_KEYS:
         name = key.upper()
-        fallback = values.get(name, legacy.get(key, ""))
-        credentials[key] = os.getenv(name, fallback) or ""
+        credentials[key] = os.getenv(name, values.get(name)) or ""
     return credentials
 
 
@@ -63,7 +61,6 @@ def load_settings():
     defaults_path = ROOT / "config.example.json"
     try:
         settings = json.loads(defaults_path.read_text(encoding="utf-8"))
-        settings.update(dict.fromkeys(SECRET_KEYS, ""))
         config_path = args.config or ROOT / "config.json"
         if args.config or (config_path.is_file() and not args.demo):
             overrides = json.loads(config_path.read_text(encoding="utf-8"))
@@ -77,8 +74,10 @@ def load_settings():
             settings.update(overrides)
     except (OSError, ValueError):
         parser.error("Не удалось прочитать конфигурацию JSON")
-    if not args.demo:
-        settings.update(load_credentials(settings))
+    if args.demo:
+        settings.update(dict.fromkeys(SECRET_KEYS, ""))
+    else:
+        settings.update(load_credentials())
     for option in ("logs", "output", "format", "cvss_threshold"):
         value = getattr(args, option)
         if value is not None:
