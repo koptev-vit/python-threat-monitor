@@ -1,4 +1,5 @@
 """Чтение ответов API и отправка уведомлений."""
+
 import logging
 import math
 
@@ -8,8 +9,11 @@ LOG = logging.getLogger(__name__)
 
 
 def request_json(method, url, service, timeout, **kwargs):
+    """Выполняет HTTP-запрос и возвращает ответ JSON и статус."""
     try:
-        response = requests.request(method, url, timeout=timeout, allow_redirects=False, **kwargs)
+        response = requests.request(
+            method, url, timeout=timeout, allow_redirects=False, **kwargs
+        )
     except requests.Timeout:
         LOG.warning("%s: истекло время ожидания", service)
         return None, "timeout"
@@ -33,10 +37,13 @@ def request_json(method, url, service, timeout, **kwargs):
 
 
 def vt_stats(payload):
+    """Проверяет и извлекает счётчики вердиктов VirusTotal."""
     try:
         stats = payload["data"]["attributes"]["last_analysis_stats"]
         values = {key: stats[key] for key in ("malicious", "suspicious")}
-        if any(type(value) is not int or value < 0 for value in values.values()):
+        if any(
+            type(value) is not int or value < 0 for value in values.values()
+        ):
             return None
         return values
     except (KeyError, TypeError):
@@ -44,8 +51,11 @@ def vt_stats(payload):
 
 
 def vulners_scores(payload, ids):
+    """Извлекает оценки CVSS для заданных CVE, отдавая приоритет v3."""
     documents = payload.get("data")
-    documents = documents.get("documents") if isinstance(documents, dict) else None
+    documents = (
+        documents.get("documents") if isinstance(documents, dict) else None
+    )
     if payload.get("result") != "OK" or not isinstance(documents, dict):
         return None
     scores = {}
@@ -57,16 +67,25 @@ def vulners_scores(payload, ids):
             value = bulletin
             for key in path:
                 value = value.get(key) if isinstance(value, dict) else None
-            if type(value) in (float, int) and math.isfinite(value) and 0 <= value <= 10:
+            if (
+                type(value) in (float, int)
+                and math.isfinite(value)
+                and 0 <= value <= 10
+            ):
                 scores[cve] = value
                 break
     return scores
 
 
 def send_telegram(token, chat_id, message, timeout):
+    """Отправляет уведомление в Telegram и возвращает статус отправки."""
     payload, status = request_json(
-        "POST", "https://api.telegram.org/bot{}/sendMessage".format(token),
-        "Telegram", timeout, json={"chat_id": chat_id, "text": message})
+        "POST",
+        "https://api.telegram.org/bot{}/sendMessage".format(token),
+        "Telegram",
+        timeout,
+        json={"chat_id": chat_id, "text": message},
+    )
     if payload is None:
         return status
     if payload.get("ok") is True:
