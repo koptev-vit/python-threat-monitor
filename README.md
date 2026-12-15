@@ -82,10 +82,3 @@ python -m unittest discover -s tests -v
 ```
 
 Тесты проверяют подсчёт DNS-запросов, корреляцию IP и CVE, границы уровней риска, обработку повреждённых строк, HTTP 429 и тайм-аутов.
-
-## Документация источников
-
-- [Suricata EVE](https://docs.suricata.io/en/suricata-8.0.5/output/eve/eve-json-output.html)
-- [VirusTotal API — отчёт об IP](https://docs.virustotal.com/reference/ip-info)
-- [Vulners API — получение данных по CVE](https://docs.vulners.com/docs/api/search/#full-data-by-id)
-- [Telegram Bot API — sendMessage](https://core.telegram.org/bots/api#sendmessage)
