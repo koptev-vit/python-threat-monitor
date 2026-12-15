@@ -1,0 +1,169 @@
+12/14/2021-19:02:32.517619  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.516206  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.1:37364 -> 172.17.0.2:8000
+12/14/2021-19:02:32.540605  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.572552  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.584069  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.608393  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.525869  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.549557  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.550013  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.518951  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.516226  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:8000 -> 172.17.0.1:37364
+12/14/2021-19:02:32.541058  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.573046  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.608881  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.584502  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.526459  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.516247  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.1:37364 -> 172.17.0.2:8000
+12/14/2021-19:02:32.550261  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.550261  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.542098  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.542098  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.519477  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.519477  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.584762  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.584762  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.573277  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.573277  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.609134  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.609134  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.526630  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.516294  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.1:37364 -> 172.17.0.2:8000
+12/14/2021-19:02:32.527618  [**] [1:2019401:43] ET INFO Vulnerable Java Version 1.8.x Detected [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.527618  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.520749  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45928
+12/14/2021-19:02:32.585614  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45942
+12/14/2021-19:02:32.542852  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45934
+12/14/2021-19:02:32.610005  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45946
+12/14/2021-19:02:32.551285  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45936
+12/14/2021-19:02:32.575221  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45940
+12/14/2021-19:02:32.516299  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:8000 -> 172.17.0.1:37364
+12/14/2021-19:02:32.520758  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.527940  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.585621  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.542859  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.610009  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.575226  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.551297  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.620573  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:8000 -> 172.17.0.1:37364
+12/14/2021-19:02:32.523207  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.551556  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.543228  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.575390  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.585965  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.610152  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.620601  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.1:37364 -> 172.17.0.2:8000
+12/14/2021-19:02:32.536549  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.524652  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45928
+12/14/2021-19:02:32.612365  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45946
+12/14/2021-19:02:32.552641  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45936
+12/14/2021-19:02:32.587205  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45942
+12/14/2021-19:02:32.578906  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45940
+12/14/2021-19:02:32.544527  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45934
+12/14/2021-19:02:32.536971  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012
+12/14/2021-19:02:32.620646  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:8000 -> 172.17.0.1:37364
+12/14/2021-19:02:32.524661  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.612370  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.544532  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.578912  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.552647  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.587212  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.620653  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.1:37364 -> 172.17.0.2:8000
+12/14/2021-19:02:32.537445  [**] [1:2019401:43] ET INFO Vulnerable Java Version 1.8.x Detected [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.537445  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.524792  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.612376  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.587220  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.544558  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.552841  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.578941  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.529540  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.621705  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.1:37364 -> 172.17.0.2:8000
+12/14/2021-19:02:32.618549  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.590610  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.556463  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.582351  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.547718  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.537932  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.621861  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:8000 -> 172.17.0.1:37364
+12/14/2021-19:02:32.531082  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45928 -> 34.91.73.37:1389
+12/14/2021-19:02:32.582406  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.592085  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.557593  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45936 -> 34.91.73.37:1389
+12/14/2021-19:02:32.620346  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45946 -> 34.91.73.37:1389
+12/14/2021-19:02:32.548395  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45934 -> 34.91.73.37:1389
+12/14/2021-19:02:32.531467  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45928
+12/14/2021-19:02:32.545157  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.548746  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45934
+12/14/2021-19:02:32.592139  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45942 -> 34.91.73.37:1389
+12/14/2021-19:02:32.621891  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.1:37364 -> 172.17.0.2:8000
+12/14/2021-19:02:32.582671  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45940
+12/14/2021-19:02:32.620698  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45946
+12/14/2021-19:02:32.557992  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45936
+12/14/2021-19:02:32.545613  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012
+12/14/2021-19:02:32.532055  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.592491  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45942
+12/14/2021-19:02:32.583172  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45940 -> 34.91.73.37:1389
+12/14/2021-19:02:32.532703  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.546215  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.592720  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.533369  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.533369  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.592956  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.592956  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.546529  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.534253  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45932
+12/14/2021-19:02:32.553412  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.594124  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45944
+12/14/2021-19:02:32.534260  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.553837  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012
+12/14/2021-19:02:32.594132  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.534597  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.594400  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.554435  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.535820  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45932
+12/14/2021-19:02:32.602823  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45944
+12/14/2021-19:02:32.554807  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.535824  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.602836  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.568219  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.535860  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.602848  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.606629  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.539117  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.569047  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012
+12/14/2021-19:02:32.541360  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45932 -> 34.91.73.37:1389
+12/14/2021-19:02:32.606723  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.569065  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.541722  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45932
+12/14/2021-19:02:32.607026  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45944
+12/14/2021-19:02:32.569436  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.557540  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.607259  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45944 -> 34.91.73.37:1389
+12/14/2021-19:02:32.558132  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.579629  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.558385  [**] [1:2034704:3] ET INFO Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.558385  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.580506  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012
+12/14/2021-19:02:32.564081  [**] [1:2034705:2] ET INFO Successful Anonymous LDAPv3 Bind Request Outbound [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45938
+12/14/2021-19:02:32.580520  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.587981  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.564092  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.564330  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.588968  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012
+12/14/2021-19:02:32.567386  [**] [1:2034722:1] ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45938
+12/14/2021-19:02:32.588989  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.567396  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.603698  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.567429  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.604995  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012
+12/14/2021-19:02:32.571030  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.571088  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.605023  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.615659  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.571466  [**] [1:2034770:2] ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 34.91.73.37:1389 -> 172.17.0.2:45938
+12/14/2021-19:02:32.616490  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012
+12/14/2021-19:02:32.574112  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:45938 -> 34.91.73.37:1389
+12/14/2021-19:02:32.616514  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.659031  [**] [1:2200074:2] SURICATA TCPv4 invalid checksum [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 172.17.0.2:54012 -> 34.91.73.37:8080
+12/14/2021-19:02:32.516206  [**] [1:2014475:10] ET INFO JAVA - Java Class Download By Vulnerable Client [**] [Classification: Misc activity] [Priority: 3] {TCP} 34.91.73.37:8080 -> 172.17.0.2:54012

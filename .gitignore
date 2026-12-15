@@ -2,9 +2,16 @@ config.json
 .env
 .venv/
 __pycache__/
-output/
+/output/*
+!/output/log4shell-verified/
+/output/log4shell-verified/*
 *.log
 .DS_Store
 .idea/
 .ruff_cache/
 .pytest_cache/
+!/output/log4shell-verified/report.json
+!/output/log4shell-verified/top_ips.png
+!/output/log4shell-verified/risk_levels.png
+!/output/log4shell-verified/monitor.log
+!/data/log4shell/suricata/*.log

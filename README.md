@@ -23,6 +23,20 @@ python monitor.py --demo
 | `monitor.log` | Журнал работы скрипта |
 | `report.csv` и `report_metadata.json` | Таблица находок и метаданные при выборе CSV |
 
+## Анализ Log4Shell
+
+В [data/log4shell](data/log4shell/) находятся [дамп Fox-IT](data/log4shell/ldap-uri-params-ev0.pcap) и [журналы Suricata 8.0.8](data/log4shell/suricata/) для этого дампа. При автономной обработке использовался параметр `-k none`. В журнале запуска путь к дампу указан относительно проекта.
+
+[Итоговый отчёт и графики](output/log4shell-verified/) получены с ответами VirusTotal и Vulners. Обработано 202 события, из расчёта исключены 122 предупреждения о контрольных суммах. Девять алертов содержат признаки CVE-2021-44228.
+
+Для повторного анализа заполните `.env` по инструкции ниже. Команда сохраняет результаты отдельно от эталонного отчёта.
+
+```bash
+python monitor.py --logs data/log4shell/suricata/eve.json --output output/recheck --no-notify
+```
+
+[Источник дампа](https://github.com/fox-it/log4shell-pcaps/blob/main/log4shell-ldap-pcaps/ldap-uri-params-ev0.pcap) · [Лицензия MIT, Fox-IT](data/log4shell/LICENSE)
+
 ## Запуск с реальными источниками
 
 ```bash

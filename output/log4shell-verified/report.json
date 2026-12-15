@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-12-15T08:54:08+00:00",
+  "mode": "live",
+  "sources": {
+    "virustotal": {
+      "status": "queried",
+      "responses": {
+        "ok": 1
+      },
+      "candidates": 1,
+      "matched": 1
+    },
+    "vulners": {
+      "status": "ok",
+      "matched": 1,
+      "candidates": 1
+    },
+    "suricata": {
+      "status": "ok",
+      "events": 202,
+      "invalid_lines": 0,
+      "checksum_alerts": {
+        "SURICATA TCPv4 invalid checksum": 122
+      },
+      "excluded_checksums": 122
+    }
+  },
+  "thresholds": {
+    "dns_threshold": 6,
+    "dns_window": 60,
+    "cvss_threshold": 7.0
+  },
+  "finding_count": 3,
+  "findings": [
+    {
+      "type": "cve",
+      "indicator": "CVE-2021-44228",
+      "alerts": 9,
+      "dns_peak": null,
+      "vt_malicious": null,
+      "vt_suspicious": null,
+      "cvss": 10.0,
+      "severity": 1,
+      "evidence": [
+        {
+          "src_ip": "34.91.73.37",
+          "dest_ip": "172.17.0.2",
+          "signature": "ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response",
+          "severity": 1,
+          "cves": {
+            "CVE-2021-44228": 10.0
+          },
+          "count": 9,
+          "virustotal": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      ],
+      "risk_score": 100,
+      "risk_level": "критический",
+      "risk_factors": {
+        "cvss": 75.0,
+        "alerts": 16.6,
+        "severity": 20
+      },
+      "reason": "CVSS +75, Число алертов +16.6, Приоритет Suricata +20 (максимум 100)",
+      "block_simulated": false,
+      "notification": "disabled"
+    },
+    {
+      "type": "ip",
+      "indicator": "34.91.73.37",
+      "alerts": 36,
+      "dns_peak": 0,
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
+      "cvss": 10.0,
+      "severity": 1,
+      "evidence": [
+        {
+          "src_ip": "34.91.73.37",
+          "dest_ip": "172.17.0.2",
+          "signature": "ET INFO Successful Anonymous LDAPv3 Bind Request Outbound",
+          "severity": 1,
+          "cves": {},
+          "count": 9,
+          "virustotal": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        },
+        {
+          "src_ip": "34.91.73.37",
+          "dest_ip": "172.17.0.2",
+          "signature": "ET ATTACK_RESPONSE Possible CVE-2021-44228 Payload via LDAPv3 Response",
+          "severity": 1,
+          "cves": {
+            "CVE-2021-44228": 10.0
+          },
+          "count": 9,
+          "virustotal": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        },
+        {
+          "src_ip": "34.91.73.37",
+          "dest_ip": "172.17.0.2",
+          "signature": "ET INFO JAVA - Java Class Download By Vulnerable Client",
+          "severity": 3,
+          "cves": {},
+          "count": 9,
+          "virustotal": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        },
+        {
+          "src_ip": "34.91.73.37",
+          "dest_ip": "172.17.0.2",
+          "signature": "ET INFO JavaClass Returned Via Anonymous Outbound LDAPv3 Bind Request",
+          "severity": 1,
+          "cves": {},
+          "count": 9,
+          "virustotal": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      ],
+      "risk_score": 76.0,
+      "risk_level": "высокий",
+      "risk_factors": {
+        "dns": 0.0,
+        "virustotal": 0,
+        "cvss": 30.0,
+        "alerts": 26.0,
+        "severity": 20
+      },
+      "reason": "CVSS +30, Число алертов +26, Приоритет Suricata +20",
+      "block_simulated": false,
+      "notification": "disabled"
+    },
+    {
+      "type": "ip",
+      "indicator": "172.17.0.2",
+      "alerts": 11,
+      "dns_peak": 0,
+      "vt_malicious": null,
+      "vt_suspicious": null,
+      "cvss": null,
+      "severity": 1,
+      "evidence": [
+        {
+          "src_ip": "172.17.0.2",
+          "dest_ip": "34.91.73.37",
+          "signature": "ET INFO Anonymous LDAPv3 Bind Request Outbound",
+          "severity": 1,
+          "cves": {},
+          "count": 9,
+          "virustotal": null
+        },
+        {
+          "src_ip": "172.17.0.2",
+          "dest_ip": "34.91.73.37",
+          "signature": "ET INFO Vulnerable Java Version 1.8.x Detected",
+          "severity": 2,
+          "cves": {},
+          "count": 2,
+          "virustotal": null
+        }
+      ],
+      "risk_score": 37.9,
+      "risk_level": "средний",
+      "risk_factors": {
+        "dns": 0.0,
+        "virustotal": 0,
+        "cvss": 0,
+        "alerts": 17.9,
+        "severity": 20
+      },
+      "reason": "Число алертов +17.9, Приоритет Suricata +20",
+      "block_simulated": false,
+      "notification": "not_required"
+    }
+  ]
+}
