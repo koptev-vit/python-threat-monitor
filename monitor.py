@@ -14,6 +14,7 @@ from matplotlib import pyplot as plt
 from matplotlib.ticker import MaxNLocator
 
 from analysis import LEVELS, analyze, read_suricata, summarize_events
+from credentials import SECRET_KEYS, load_credentials
 from integrations import request_json, send_telegram, vt_stats, vulners_scores
 
 plt.switch_backend("Agg")
@@ -23,7 +24,7 @@ LOG = logging.getLogger(__name__)
 
 
 def load_settings():
-    """Объединяет настройки из JSON и аргументы запуска, проверяет их."""
+    """Проверяет настройки из JSON, окружения и командной строки."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--demo", action="store_true", help="Офлайн-пример без отправки данных"
@@ -43,6 +44,7 @@ def load_settings():
     defaults_path = ROOT / "config.example.json"
     try:
         settings = json.loads(defaults_path.read_text(encoding="utf-8"))
+        settings.update(dict.fromkeys(SECRET_KEYS, ""))
         config_path = args.config or ROOT / "config.json"
         if args.config or (config_path.is_file() and not args.demo):
             overrides = json.loads(config_path.read_text(encoding="utf-8"))
@@ -56,6 +58,8 @@ def load_settings():
             settings.update(overrides)
     except (OSError, ValueError):
         parser.error("Не удалось прочитать конфигурацию JSON")
+    if not args.demo:
+        settings.update(load_credentials(settings))
     for option in ("logs", "output", "format", "cvss_threshold"):
         value = getattr(args, option)
         if value is not None:
@@ -75,10 +79,7 @@ def load_settings():
     for name in (
         "logs",
         "output",
-        "virustotal_api_key",
-        "vulners_api_key",
-        "telegram_bot_token",
-        "telegram_chat_id",
+        *SECRET_KEYS,
     ):
         if not isinstance(settings[name], str):
             parser.error("{}: требуется строка".format(name))

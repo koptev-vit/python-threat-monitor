@@ -5,6 +5,8 @@ from pathlib import Path
 
 import requests
 
+from credentials import load_credentials
+
 
 def telegram(token, method, wait=0):
     """Вызывает метод Telegram и сообщает об ошибках подключения и API."""
@@ -28,7 +30,7 @@ def telegram(token, method, wait=0):
         raise SystemExit("Получен некорректный ответ Telegram.") from None
     if not data.get("ok"):
         if response.status_code in (401, 404):
-            raise SystemExit("Проверьте токен бота в config.json.")
+            raise SystemExit("Проверьте TELEGRAM_BOT_TOKEN в .env.")
         if response.status_code == 409:
             raise SystemExit(
                 "Конфликт getUpdates. Проверьте другие запущенные "
@@ -42,17 +44,20 @@ def telegram(token, method, wait=0):
 
 def main():
     """Проверяет бота и выводит идентификаторы личных чатов."""
+    path = Path(__file__).with_name("config.json")
     try:
-        config = json.loads(
-            Path(__file__).with_name("config.json").read_text(encoding="utf-8")
+        legacy = (
+            json.loads(path.read_text(encoding="utf-8"))
+            if path.is_file()
+            else {}
         )
     except (OSError, ValueError):
-        raise SystemExit(
-            "Не удалось прочитать config.json рядом со скриптом."
-        ) from None
-    token = config.get("telegram_bot_token")
+        raise SystemExit("Не удалось прочитать config.json.") from None
+    if not isinstance(legacy, dict):
+        raise SystemExit("В config.json ожидается объект JSON.")
+    token = load_credentials(legacy)["telegram_bot_token"]
     if not isinstance(token, str) or not token.strip():
-        raise SystemExit("Заполните telegram_bot_token в config.json.")
+        raise SystemExit("Заполните TELEGRAM_BOT_TOKEN в .env.")
     token = token.strip()
     bot = telegram(token, "getMe")
     print(f"Бот: https://t.me/{bot['username']}", flush=True)
@@ -80,7 +85,7 @@ def main():
         )
     for chat_id, username in chats.items():
         name = f"@{username}" if username else "Личный чат без username"
-        print(f'{name} → "telegram_chat_id": "{chat_id}"')
+        print(f"{name} → TELEGRAM_CHAT_ID={chat_id}")
 
 
 if __name__ == "__main__":
